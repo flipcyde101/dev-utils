@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "target": {
+    "runtime": { "name": "node", "version": "24.19.0" },
+    "platform": { "os": "linux", "cpu": "x64", "libc": "glibc" }
+  },
+  "lanes": {
+    "base": {
+      "label": "base",
+      "pins": {
+        "runtime": { "name": "node", "version": "24.19.0" },
+        "platform": { "os": "linux", "cpu": "x64", "libc": "glibc" }
+      },
+      "coverage": { "complete": true, "packageCount": 4 },
+      "npmLock": {
+        "lockfileVersion": 3,
+        "packages": {
+          "": { "name": "widget", "dependencies": { "lightningcss": "^1.30.0" } },
+          "node_modules/lightningcss": {
+            "version": "1.30.1",
+            "dependencies": { "detect-libc": "^2.0.3" }
+          },
+          "node_modules/detect-libc": { "version": "2.0.3" },
+          "node_modules/lightningcss-linux-x64-gnu": {
+            "version": "1.30.1",
+            "optional": true,
+            "os": ["linux"],
+            "cpu": ["x64"],
+            "libc": ["glibc"]
+          },
+          "node_modules/lightningcss-win32-x64-msvc": {
+            "version": "1.30.1",
+            "optional": true,
+            "os": ["win32"],
+            "cpu": ["x64"]
+          }
+        }
+      }
+    },
+    "head": {
+      "label": "head",
+      "pins": {
+        "runtime": { "name": "node", "version": "24.19.0" },
+        "platform": { "os": "linux", "cpu": "x64", "libc": "glibc" }
+      },
+      "coverage": { "complete": true, "packageCount": 4 },
+      "npmLock": {
+        "lockfileVersion": 3,
+        "packages": {
+          "": { "name": "widget", "dependencies": { "lightningcss": "^1.30.0" } },
+          "node_modules/lightningcss": {
+            "version": "1.30.1",
+            "dependencies": { "detect-libc": "^2.0.3" }
+          },
+          "node_modules/detect-libc": { "version": "2.0.4" },
+          "node_modules/lightningcss-linux-x64-gnu": {
+            "version": "1.30.1",
+            "optional": true,
+            "os": ["linux"],
+            "cpu": ["x64"],
+            "libc": ["glibc"]
+          },
+          "node_modules/lightningcss-win32-x64-msvc": {
+            "version": "1.30.2",
+            "optional": true,
+            "os": ["win32"],
+            "cpu": ["x64"]
+          }
+        }
+      }
+    }
+  }
+}

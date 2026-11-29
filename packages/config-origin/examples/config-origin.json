@@ -1,0 +1,21 @@
+{
+  "key": "basePath",
+  "sensitiveKeys": ["apiToken"],
+  "layers": [
+    {
+      "name": "defaults",
+      "values": {
+        "basePath": "/v1",
+        "timeoutMs": 5000,
+        "apiToken": "tok_default_placeholder"
+      }
+    },
+    {
+      "name": "environment",
+      "values": {
+        "basePath": "",
+        "apiToken": "tok_example_override"
+      }
+    }
+  ]
+}

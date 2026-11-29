@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "contract": {
+    "format": "nextest-config-output",
+    "version": "1",
+    "keys": [
+      {
+        "name": "profile",
+        "type": "string",
+        "default": "default"
+      },
+      {
+        "name": "retries",
+        "type": "integer",
+        "default": 0
+      },
+      {
+        "name": "test-threads",
+        "type": "integer",
+        "optional": true
+      },
+      {
+        "name": "fail-fast",
+        "type": "boolean",
+        "default": true
+      },
+      {
+        "name": "slow-timeout",
+        "type": "object"
+      }
+    ]
+  },
+  "capture": {
+    "text": "{\"profile\":\"ci\",\"retries\":2,\"test-threads\":4,\"fail-fast\":true,\"slow-timeout\":{\"period\":\"60s\",\"terminateAfter\":2}}"
+  },
+  "provenance": [
+    {
+      "key": "profile",
+      "source": "override",
+      "origin": "cli:--profile"
+    },
+    {
+      "key": "retries",
+      "source": "override",
+      "origin": "config:profile.ci"
+    },
+    {
+      "key": "test-threads",
+      "source": "override",
+      "origin": "config:profile.ci"
+    },
+    {
+      "key": "fail-fast",
+      "source": "default"
+    },
+    {
+      "key": "slow-timeout",
+      "source": "default"
+    }
+  ]
+}

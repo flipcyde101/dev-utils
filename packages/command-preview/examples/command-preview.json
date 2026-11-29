@@ -1,0 +1,11 @@
+{
+  "command": "Copy-Item \"D:\\Workspace\\Sample App\\configs\\app.json\" logs/*.log -Verbose",
+  "shell": "powershell",
+  "cwd": "D:\\Workspace\\Sample App",
+  "candidatePaths": [
+    "configs/app.json",
+    "logs/build.log",
+    "logs/test.log",
+    "logs/archive/old.log"
+  ]
+}

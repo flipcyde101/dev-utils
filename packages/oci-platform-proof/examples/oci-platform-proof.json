@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "requestedPlatform": {
+    "os": "linux",
+    "architecture": "arm64",
+    "variant": "v8"
+  },
+  "indexDescriptor": {
+    "digest": "sha256:1111111111111111111111111111111111111111111111111111111111111111",
+    "mediaType": "application/vnd.oci.image.manifest.v1+json",
+    "platform": {
+      "os": "linux",
+      "architecture": "arm64",
+      "variant": "v8"
+    }
+  },
+  "imageConfig": {
+    "digest": "sha256:2222222222222222222222222222222222222222222222222222222222222222",
+    "baseStage": "scratch",
+    "os": "linux",
+    "architecture": "arm64",
+    "variant": "v8",
+    "rootfsLayerCount": 1
+  },
+  "artifact": {
+    "kind": "elf",
+    "elfHeaderHex": "7f454c460201010000000000000000000200b70001000000"
+  }
+}

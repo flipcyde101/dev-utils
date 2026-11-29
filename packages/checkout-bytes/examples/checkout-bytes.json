@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "files": [
+    {
+      "path": "docs/readme.txt",
+      "blob": {
+        "encoding": "utf8",
+        "data": "line one\nline two\n",
+        "oid": "e5c5c5583f49a34e86ce622b59363df99e09d4c6"
+      },
+      "checkout": {
+        "encoding": "utf8",
+        "data": "line one\r\nline two\r\n"
+      },
+      "attributes": {
+        "text": "set",
+        "eol": "crlf",
+        "provenance": "captured git check-attr text eol -- docs/readme.txt"
+      }
+    },
+    {
+      "path": "assets/logo.bin",
+      "blob": {
+        "encoding": "base64",
+        "data": "AAEC/w==",
+        "oid": "f971a5e28b6c4cb237ca3c7349e33bb600dbc907"
+      },
+      "checkout": {
+        "encoding": "base64",
+        "data": "AAEC/w=="
+      },
+      "attributes": {
+        "text": "unset",
+        "eol": "unspecified",
+        "provenance": "captured git check-attr text eol -- assets/logo.bin"
+      }
+    }
+  ]
+}

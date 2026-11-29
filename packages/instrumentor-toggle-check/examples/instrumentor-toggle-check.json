@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "instrumentor": "synthetic-http-client",
+  "narratives": [
+    {
+      "id": "explicit-enable-startup",
+      "mode": "enabled",
+      "discovery": {
+        "enabled": true,
+        "discovered": true
+      },
+      "startupObservations": [
+        { "seq": 1, "phase": "config", "action": "set_enabled" },
+        { "seq": 2, "phase": "discovery", "action": "discovered" },
+        { "seq": 3, "phase": "init", "action": "initialized" }
+      ],
+      "finalState": {
+        "active": true,
+        "exitCode": 0
+      }
+    },
+    {
+      "id": "explicit-disable-survives-discovery",
+      "mode": "disabled",
+      "discovery": {
+        "enabled": true,
+        "discovered": true
+      },
+      "startupObservations": [
+        { "seq": 1, "phase": "config", "action": "set_disabled" },
+        { "seq": 2, "phase": "discovery", "action": "discovered" },
+        { "seq": 3, "phase": "discovery", "action": "skipped_disabled" }
+      ],
+      "finalState": {
+        "active": false,
+        "exitCode": 0
+      }
+    },
+    {
+      "id": "default-discovery-startup",
+      "mode": "default",
+      "discovery": {
+        "enabled": true,
+        "discovered": true
+      },
+      "startupObservations": [
+        { "seq": 1, "phase": "discovery", "action": "discovered" },
+        { "seq": 2, "phase": "init", "action": "initialized" }
+      ],
+      "finalState": {
+        "active": true,
+        "exitCode": 0
+      }
+    }
+  ]
+}

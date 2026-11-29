@@ -1,0 +1,14 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {evaluateReplay,reduceTrace} from '../src/core.js';
+const ev=(...names)=>names.map(name=>({name,runId:'a'}));
+const check=(events,observed)=>evaluateReplay({schemaVersion:1,scenarios:[{id:'demo',events,observed}]});
+test('stop requests are idempotent',()=>assert.equal(check(ev('START','STOP','STOP'),[{state:'RUNNING',effects:[]},{state:'STOP_REQUESTED',effects:['STOP_REQUEST']},{state:'STOP_REQUESTED',effects:[]}]).state,'PASS'));
+test('disconnect and restart retain uncertainty',()=>assert.equal(check(ev('START','DISCONNECT','RESTART','COMPLETED'),['RUNNING','OUTCOME_UNKNOWN','OUTCOME_UNKNOWN','OUTCOME_UNKNOWN'].map(state=>({state,effects:[]}))).state,'PASS'));
+test('wrong run cannot complete',()=>assert.equal(check([{name:'START',runId:'a'},{name:'COMPLETED',runId:'b'}],[{state:'RUNNING',effects:[]},{state:'RUNNING',effects:[]}]).state,'PASS'));
+test('first divergence prefix',()=>assert.equal(check(ev('START','STOP','COMPLETED'),[{state:'RUNNING',effects:[]},{state:'TERMINAL',effects:[]},{state:'TERMINAL',effects:[]}]).counterexample.events.length,2));
+test('missing observations remain unknown',()=>assert.equal(check(ev('START'),[]).state,'UNKNOWN'));
+test('invalid input rejected',()=>assert.throws(()=>evaluateReplay({schemaVersion:2})));
+test('trace reduction',()=>assert.deepEqual(reduceTrace([1,2,3],xs=>xs.includes(2)),[2]));
+test('scenario and event caps',()=>{assert.throws(()=>evaluateReplay({schemaVersion:1,scenarios:Array(101).fill({})}));assert.throws(()=>check(ev(...Array(65).fill('START')),[]));});
+test('cleanup resolves stopped completion',()=>assert.equal(check(ev('START','STOP','COMPLETED','CLEANUP_CONFIRMED'),[{state:'RUNNING',effects:[]},{state:'STOP_REQUESTED',effects:['STOP_REQUEST']},{state:'STOP_REQUESTED',effects:[]},{state:'TERMINAL',effects:[]}]).state,'PASS'));

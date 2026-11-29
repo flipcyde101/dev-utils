@@ -1,0 +1,10 @@
+{
+  "decimalSeparator": ".",
+  "columns": [
+    { "name": "zip_code", "kind": "id", "width": 5 },
+    { "name": "posted_on", "kind": "date" },
+    { "name": "amount", "kind": "decimal" },
+    { "name": "memo", "kind": "text" }
+  ],
+  "csv": "zip_code,posted_on,amount,memo\n02139,2026-11-27,140.50,Quarterly renewal\n731,2026-11-27,\"14,50\",\"=SUM(C2:C3)\"\n"
+}

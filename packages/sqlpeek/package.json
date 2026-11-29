@@ -1,0 +1,36 @@
+{
+  "name": "sqlpeek",
+  "version": "0.1.0",
+  "description": "Strict read-only SQLite CLI inspector and localhost web studio powered by Node 24 node:sqlite",
+  "type": "module",
+  "bin": {
+    "sqlpeek": "./bin/sqlpeek.js"
+  },
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "start": "node ./bin/sqlpeek.js"
+  },
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "keywords": [
+    "sqlite",
+    "read-only",
+    "inspector",
+    "database",
+    "sql",
+    "studio"
+  ],
+  "license": "MIT",
+  "private": true
+}

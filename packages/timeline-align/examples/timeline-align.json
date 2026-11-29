@@ -1,0 +1,8 @@
+{
+  "events": [
+    { "id": "gateway-utc", "at": "2026-11-27T16:00:10Z" },
+    { "id": "worker-denver", "at": "2026-11-27T09:00:05-07:00" },
+    { "id": "sensor-skewed", "at": "2026-11-27T16:00:20Z", "offsetSeconds": -18 },
+    { "id": "desktop-note", "at": "2026-11-27T09:00:00" }
+  ]
+}

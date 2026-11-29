@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "command": "metric-window-check",
+  "sourceCommit": "caea965d2a05fe38bf7a8bbda55a8285f415979b",
+  "sourceTree": "4229dbab5c0a1ff1d9b84749e78ec57bd55f306f",
+  "expectedExampleStatus": "pass",
+  "blobs": [
+    {
+      "path": ".gitattributes",
+      "oid": "6313b56c57848efce05faa7aa7e901ccfc2886ea"
+    },
+    {
+      "path": ".gitignore",
+      "oid": "27fcb44c3e17b01e89b3c06f5f677d7cfb4b0b4c"
+    },
+    {
+      "path": "cli.mjs",
+      "oid": "693c2015e51dfc6dd0690194e1c87403ac20bfb4"
+    },
+    {
+      "path": "src/contract.mjs",
+      "oid": "b358cf78d0c6a951356ef11de623ffd840c908fa"
+    },
+    {
+      "path": "src/tools/metric-window-check.mjs",
+      "oid": "e3365e90b735a8cdf0072128d7e218e619b4145f"
+    },
+    {
+      "path": "test/metric-window-check.test.mjs",
+      "oid": "d0f0d26e3a8a53ac74aa4c4f6cafaa68b7ba44d2"
+    },
+    {
+      "path": "examples/metric-window-check.json",
+      "oid": "a8a9a44c7912898a34a091b2b1bc2eaad70b89b9"
+    }
+  ]
+}

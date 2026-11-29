@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "id": "table-change-card",
+      "name": "Table Change Card",
+      "lane": "G2",
+      "type": "general",
+      "input": "{beforeCsv,afterCsv,key}",
+      "output": "Handle ordinary quoted CSV and compare rows by unique key with added, removed, changed and duplicate evidence.",
+      "accept": "Quoted comma parses correctly, duplicate keys are reported, and one edited cell is attributed to its row."
+    }
+  ]
+}

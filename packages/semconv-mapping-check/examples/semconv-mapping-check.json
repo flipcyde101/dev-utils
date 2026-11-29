@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "mappingSource": {
+    "format": "otel-genai-semconv-table-v1",
+    "version": "1.30.0",
+    "sourceDigest": "sha256:3febbf8fbe3db1a950182e83313ac3ee36f2acb9b5a1bbb3997590a4e1650a06"
+  },
+  "truthTable": [
+    {
+      "inputKind": "provider.wrapper",
+      "category": "generic_provider",
+      "expectedOperation": null
+    },
+    {
+      "inputKind": "provider.step",
+      "category": "generic_provider",
+      "expectedOperation": null
+    },
+    {
+      "inputKind": "agent.invoke",
+      "category": "agent",
+      "expectedOperation": "invoke_agent"
+    },
+    {
+      "inputKind": "llm.chat",
+      "category": "inference",
+      "expectedOperation": "chat"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt-provider-wrapper",
+      "inputKind": "provider.wrapper",
+      "category": "generic_provider",
+      "observedOperation": null
+    },
+    {
+      "id": "evt-provider-step",
+      "inputKind": "provider.step",
+      "category": "generic_provider",
+      "observedOperation": null
+    },
+    {
+      "id": "evt-agent-1",
+      "inputKind": "agent.invoke",
+      "category": "agent",
+      "observedOperation": "invoke_agent"
+    },
+    {
+      "id": "evt-infer-1",
+      "inputKind": "llm.chat",
+      "category": "inference",
+      "observedOperation": "chat"
+    }
+  ]
+}

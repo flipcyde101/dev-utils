@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "scopeId": "collector-a",
+  "expectedInformers": ["pods", "nodes", "services"],
+  "events": [
+    { "id": "e1", "scopeId": "collector-a", "type": "registered", "informerId": "pods", "timestampMs": 1000 },
+    { "id": "e2", "scopeId": "collector-a", "type": "registered", "informerId": "nodes", "timestampMs": 1005 },
+    { "id": "e3", "scopeId": "collector-a", "type": "registered", "informerId": "services", "timestampMs": 1010 },
+    { "id": "e4", "scopeId": "collector-b", "type": "ready", "timestampMs": 1020 },
+    { "id": "e5", "scopeId": "collector-a", "type": "synced", "informerId": "nodes", "timestampMs": 1200 },
+    { "id": "e6", "scopeId": "collector-a", "type": "synced", "informerId": "pods", "timestampMs": 1350 },
+    { "id": "e7", "scopeId": "collector-a", "type": "synced", "informerId": "services", "timestampMs": 1400 },
+    { "id": "e8", "scopeId": "collector-a", "type": "ready", "timestampMs": 1450 }
+  ]
+}

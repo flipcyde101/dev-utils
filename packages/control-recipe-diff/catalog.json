@@ -1,0 +1,9 @@
+[
+  {
+    "id": "control-recipe-diff",
+    "rank": 20,
+    "bottleneck": "Compare two supplied experiment plans against their explicit allowed differences.",
+    "overlap": "Standalone local evidence checker.",
+    "contract": "Compare two supplied experiment plans against their explicit allowed differences."
+  }
+]

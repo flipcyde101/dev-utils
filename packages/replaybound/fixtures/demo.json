@@ -1,0 +1,1 @@
+{"schemaVersion":1,"scenarios":[{"id":"disconnect-completion","events":[{"name":"START","runId":"demo"},{"name":"DISCONNECT","runId":"demo"},{"name":"COMPLETED","runId":"demo"}],"observed":[{"state":"RUNNING","effects":[]},{"state":"OUTCOME_UNKNOWN","effects":[]},{"state":"TERMINAL","effects":[]}]}]}

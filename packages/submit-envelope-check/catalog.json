@@ -1,0 +1,9 @@
+[
+  {
+    "id": "submit-envelope-check",
+    "rank": 3,
+    "bottleneck": "Measure rendered arguments, environment and request size against supplied submission limits.",
+    "overlap": "Standalone local evidence checker.",
+    "contract": "Measure rendered arguments, environment and request size against supplied submission limits."
+  }
+]

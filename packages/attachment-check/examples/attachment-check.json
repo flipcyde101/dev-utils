@@ -1,0 +1,21 @@
+{
+  "rules": {
+    "count": 2,
+    "minCount": 2,
+    "maxBytes": 100000,
+    "extensions": [".pdf", ".csv"],
+    "requiredNames": ["summary.pdf", "metrics.csv"]
+  },
+  "attachments": [
+    {
+      "name": "summary.pdf",
+      "size": 145000,
+      "mediaType": "application/pdf"
+    },
+    {
+      "name": "notes.pdf",
+      "size": 24000,
+      "mediaType": "application/pdf"
+    }
+  ]
+}

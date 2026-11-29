@@ -1,0 +1,7 @@
+{
+  "stages": [
+    { "stage": "submitter", "expected": ["node", "--test", "C:/synthetic/my tests/a.test.mjs"], "captured": ["node", "--test", "C:/synthetic/my tests/a.test.mjs"] },
+    { "stage": "container", "expected": ["node", "--test", "C:/synthetic/my tests/a.test.mjs"], "captured": ["node", "--test", "C:/synthetic/my", "tests/a.test.mjs"] },
+    { "stage": "runner", "expected": ["node", "--test", "C:/synthetic/my tests/a.test.mjs"] }
+  ]
+}

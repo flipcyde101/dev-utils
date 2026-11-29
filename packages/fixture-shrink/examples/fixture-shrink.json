@@ -1,0 +1,15 @@
+{
+  "idField": "id",
+  "parentField": "parentId",
+  "target": { "field": "status", "value": "failed" },
+  "requiredIds": ["ctrl-baseline"],
+  "rows": [
+    { "id": "org-1", "parentId": null, "status": "ok", "label": "Root Org" },
+    { "id": "team-1", "parentId": "org-1", "status": "ok", "label": "Platform Team" },
+    { "id": "job-fail", "parentId": "team-1", "status": "failed", "label": "Nightly Import" },
+    { "id": "ctrl-root", "parentId": null, "status": "ok", "label": "Control Org" },
+    { "id": "ctrl-baseline", "parentId": "ctrl-root", "status": "ok", "label": "Baseline Control" },
+    { "id": "noise-1", "parentId": "org-1", "status": "ok", "label": "Unrelated Sibling" },
+    { "id": "noise-2", "parentId": null, "status": "ok", "label": "Unrelated Root" }
+  ]
+}

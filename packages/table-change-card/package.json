@@ -1,0 +1,12 @@
+{
+  "name": "table-change-card",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT"
+}

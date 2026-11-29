@@ -1,0 +1,14 @@
+{
+  "name": "argv-roundtrip",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Compare expected and captured argument arrays across stages and locate the first change.",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test \"test/argv-roundtrip.test.mjs\""
+  },
+  "license": "MIT"
+}

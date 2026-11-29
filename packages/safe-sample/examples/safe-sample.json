@@ -1,0 +1,30 @@
+{
+  "limit": 2,
+  "seed": "example-sample-v1",
+  "tables": [
+    {
+      "name": "accounts",
+      "primaryKey": "id",
+      "foreignKeys": [],
+      "replaceColumns": ["id", "owner_email", "api_token"],
+      "rows": [
+        { "id": "acct-real-101", "owner_email": "dana@internal.example", "api_token": "tok-demo-secret-1", "tier": "team", "notes": null },
+        { "id": "acct-real-102", "owner_email": "alex@internal.example", "api_token": null, "tier": "starter", "notes": "trial" },
+        { "id": "acct-real-103", "owner_email": "morgan@internal.example", "api_token": "tok-demo-secret-3", "tier": "team", "notes": null }
+      ]
+    },
+    {
+      "name": "sessions",
+      "primaryKey": "session_id",
+      "foreignKeys": [
+        { "column": "account_id", "referencesTable": "accounts", "referencesColumn": "id" }
+      ],
+      "replaceColumns": ["session_token"],
+      "rows": [
+        { "session_id": "sess-1", "account_id": "acct-real-103", "session_token": "sess-secret-3", "region": "us-west" },
+        { "session_id": "sess-2", "account_id": "acct-real-101", "session_token": "sess-secret-1", "region": "us-east" },
+        { "session_id": "sess-3", "account_id": "acct-real-102", "session_token": null, "region": "eu-west" }
+      ]
+    }
+  ]
+}

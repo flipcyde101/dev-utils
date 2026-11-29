@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "command": "semconv-mapping-check",
+  "sourceCommit": "caea965d2a05fe38bf7a8bbda55a8285f415979b",
+  "sourceTree": "4229dbab5c0a1ff1d9b84749e78ec57bd55f306f",
+  "expectedExampleStatus": "pass",
+  "blobs": [
+    {
+      "path": ".gitattributes",
+      "oid": "6313b56c57848efce05faa7aa7e901ccfc2886ea"
+    },
+    {
+      "path": ".gitignore",
+      "oid": "27fcb44c3e17b01e89b3c06f5f677d7cfb4b0b4c"
+    },
+    {
+      "path": "cli.mjs",
+      "oid": "693c2015e51dfc6dd0690194e1c87403ac20bfb4"
+    },
+    {
+      "path": "src/contract.mjs",
+      "oid": "b358cf78d0c6a951356ef11de623ffd840c908fa"
+    },
+    {
+      "path": "src/tools/semconv-mapping-check.mjs",
+      "oid": "5ede94acaa10cdc37bc6f72613432592a1120ce7"
+    },
+    {
+      "path": "test/semconv-mapping-check.test.mjs",
+      "oid": "bda4e08b0519a7ba9549229f1ce9b1577ea999f8"
+    },
+    {
+      "path": "examples/semconv-mapping-check.json",
+      "oid": "441a642170c93999ff95321ed09da8f8aedec897"
+    }
+  ]
+}

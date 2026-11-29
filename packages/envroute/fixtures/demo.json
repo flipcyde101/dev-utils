@@ -1,0 +1,1 @@
+{"schemaVersion":1,"key":"foo","windows":[{"name":"Foo","source":"host","presence":"SET"}],"wsl":{"transfers":[{"name":"foo","mode":"w2l"}],"local":[]},"compose":{"candidates":[{"source":"cli","kind":"CLI","presence":"EMPTY"}]}}

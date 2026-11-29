@@ -1,0 +1,8 @@
+{
+  "limits": { "maxArgChars": 40, "maxArgs": 10, "maxEnvChars": 200, "maxRequestChars": 500 },
+  "steps": [
+    { "id": "build", "args": ["build", "-t", "synthetic/app:1", "."], "env": { "CI": "true", "LANG": "C" } },
+    { "id": "test", "args": ["node", "--test", "--test-name-pattern=synthetic-oversized-argument-for-the-example"], "env": { "CI": "true" } }
+  ],
+  "request": { "project": "synthetic", "steps": ["build", "test"] }
+}

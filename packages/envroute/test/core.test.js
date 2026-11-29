@@ -1,0 +1,10 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {evaluateRoute} from '../src/core.js';
+const base=()=>({schemaVersion:1,key:'foo',windows:[{name:'Foo',source:'host',presence:'SET'}],wsl:{transfers:[{name:'foo',mode:'w2l'}],local:[]},compose:{candidates:[]}});
+test('mapped Windows source transfers',()=>assert.equal(evaluateRoute(base()).steps[1].status,'SET'));
+test('Linux case is exact',()=>{let x=base();x.wsl.local=[{name:'FOO',source:'local',presence:'EMPTY'}];assert.equal(evaluateRoute(x).steps[1].source,'host');});
+test('reverse direction does not transfer',()=>{let x=base();x.wsl.transfers[0].mode='l2w';assert.equal(evaluateRoute(x).steps[1].status,'UNSET');});
+test('empty CLI wins',()=>{let x=base();x.compose.candidates=[{source:'cli',kind:'CLI',presence:'EMPTY'},{source:'image',kind:'IMAGE',presence:'SET'}];assert.equal(evaluateRoute(x).steps[2].status,'EMPTY');});
+test('unknown interpolation',()=>{let x=base();x.compose.candidates=[{source:'interp',kind:'INTERPOLATED',presence:'UNKNOWN'}];assert.equal(evaluateRoute(x).state,'UNKNOWN');});
+test('reject raw values and duplicate ranks',()=>{let x=base();x.value='secret';assert.throws(()=>evaluateRoute(x));x=base();x.compose.candidates=[{source:'a',kind:'CLI',presence:'SET'},{source:'b',kind:'CLI',presence:'EMPTY'}];assert.throws(()=>evaluateRoute(x));});

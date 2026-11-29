@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "policy": { "maxRetries": 2, "initialVersion": 0 },
+  "executions": [
+    {
+      "id": "exec-100",
+      "recordedOutcome": "success",
+      "records": [
+        { "kind": "worker_read", "workerId": "worker-a", "version": 0 },
+        { "kind": "claim_attempt", "workerId": "worker-a", "expectedVersion": 0, "outcome": "claimed", "newVersion": 1, "observedStatus": "running" },
+        { "kind": "finish", "workerId": "worker-a", "status": "success", "observedStatus": "success" }
+      ]
+    },
+    {
+      "id": "exec-101",
+      "parentId": "exec-100",
+      "recordedOutcome": "success",
+      "records": [
+        { "kind": "worker_read", "workerId": "worker-a", "version": 0 },
+        { "kind": "worker_read", "workerId": "worker-b", "version": 0 },
+        { "kind": "claim_attempt", "workerId": "worker-a", "expectedVersion": 0, "outcome": "claimed", "newVersion": 1, "observedStatus": "running" },
+        { "kind": "claim_attempt", "workerId": "worker-b", "expectedVersion": 0, "outcome": "conflict", "observedStatus": "running" },
+        { "kind": "finish", "workerId": "worker-a", "status": "success", "observedStatus": "success" }
+      ]
+    },
+    {
+      "id": "exec-102",
+      "parentId": "exec-100",
+      "recordedOutcome": "success",
+      "records": [
+        { "kind": "worker_read", "workerId": "worker-c", "version": 0 },
+        { "kind": "claim_attempt", "workerId": "worker-c", "expectedVersion": 0, "outcome": "claimed", "newVersion": 1, "observedStatus": "running" },
+        { "kind": "worker_lost", "workerId": "worker-c", "observedStatus": "crashed" },
+        { "kind": "retry", "newVersion": 2 },
+        { "kind": "worker_read", "workerId": "worker-d", "version": 2 },
+        { "kind": "claim_attempt", "workerId": "worker-d", "expectedVersion": 2, "outcome": "claimed", "newVersion": 3, "observedStatus": "running" },
+        { "kind": "finish", "workerId": "worker-d", "status": "success", "observedStatus": "success" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "parent": {
+    "revision": "seo-parent-rev",
+    "command": ["node", "run-seo-check.mjs"],
+    "runner": "ubuntu-24.04",
+    "fixtures": [
+      { "id": "seo-pages", "digest": "pages-v1" }
+    ]
+  },
+  "candidate": {
+    "revision": "seo-candidate-rev",
+    "command": ["node", "run-seo-check.mjs"],
+    "runner": "ubuntu-24.04",
+    "fixtures": [
+      { "id": "seo-pages", "digest": "pages-v1" },
+      { "id": "dns-override", "digest": "dns-v1" }
+    ]
+  },
+  "allowedDifferences": ["revision"]
+}

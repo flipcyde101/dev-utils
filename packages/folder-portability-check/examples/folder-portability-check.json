@@ -1,0 +1,13 @@
+{
+  "paths": [
+    "docs/Guide.md",
+    "docs/guide.md",
+    "notes/AUX.txt",
+    "assets/caf\u00e9.png",
+    "assets/cafe\u0301.png",
+    "exports/report.",
+    "exports/report",
+    "service-a/config.json",
+    "service-b/config.json"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "seed": "seed-synthetic-001",
+  "policy": { "maxAttempts": 3, "dedupeByIdempotencyKey": true },
+  "cases": [
+    { "caseId": "sched-ok", "adapter": "scheduling", "scenario": "success" },
+    { "caseId": "crm-recover", "adapter": "crm", "scenario": "recover", "failures": 2 },
+    { "caseId": "notify-exhaust", "adapter": "notification", "scenario": "exhaust" },
+    { "caseId": "notify-ok", "adapter": "notification", "scenario": "success" }
+  ],
+  "replay": [
+    { "eventId": "evt-001", "caseId": "sched-ok" },
+    { "eventId": "evt-002", "caseId": "sched-ok" },
+    { "eventId": "evt-003", "caseId": "crm-recover" },
+    { "eventId": "evt-004", "caseId": "crm-recover" },
+    { "eventId": "evt-005", "caseId": "notify-exhaust" },
+    { "eventId": "evt-006", "caseId": "notify-ok" }
+  ]
+}

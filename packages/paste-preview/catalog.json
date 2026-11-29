@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "id": "paste-preview",
+      "name": "Paste Preview",
+      "lane": "G1",
+      "type": "general",
+      "input": "{text,literals?:[string],collapseRepeatedLines?:boolean}",
+      "output": "Mask selected literals and supported token shapes, optionally collapse exact adjacent repeated lines, and return UTF-8 before/after sizes.",
+      "accept": "A supplied dummy secret never appears in output; content order is preserved and size changes are exact."
+    }
+  ]
+}

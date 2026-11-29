@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "id": "restore-sample",
+      "name": "Restore Sample",
+      "lane": "G3",
+      "type": "general",
+      "input": "{expected:[{path,sha256,size}],restored:[{path,sha256}],count,seed}",
+      "output": "Choose repeatable sample indices and verify actual supplied restore digests; report fraction tested. No backup writes from this projection.",
+      "accept": "Missing selected restore stays unverified. Hash mismatch fails. Deterministic seed chooses the same paths."
+    }
+  ]
+}

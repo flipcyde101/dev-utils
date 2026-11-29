@@ -1,0 +1,14 @@
+{
+  "name": "submit-envelope-check",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Measure rendered arguments, environment and request size against supplied submission limits.",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test \"test/submit-envelope-check.test.mjs\""
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,7 @@
+{
+  "text": "Running check\nAuthorization: Bearer demo-dummy-secret-001\nretry: waiting for lock\nretry: waiting for lock\nretry: waiting for lock\nAPI_KEY=demo-dummy-key-998877\nCheck complete",
+  "literals": [
+    "demo-dummy-secret-001"
+  ],
+  "collapseRepeatedLines": true
+}

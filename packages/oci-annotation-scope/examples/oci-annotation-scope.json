@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "expected": {
+    "org.opencontainers.image.source": "https://example.invalid/synthetic/widget",
+    "org.opencontainers.image.revision": "0000000000000000000000000000000000000001"
+  },
+  "index": {
+    "digest": "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "annotations": {
+      "org.opencontainers.image.source": "https://example.invalid/synthetic/widget",
+      "org.opencontainers.image.revision": "0000000000000000000000000000000000000001"
+    }
+  },
+  "variants": [
+    {
+      "platform": { "os": "linux", "architecture": "amd64" },
+      "descriptor": {
+        "digest": "sha256:1111111111111111111111111111111111111111111111111111111111111111",
+        "annotations": {
+          "org.opencontainers.image.source": "https://example.invalid/synthetic/widget",
+          "org.opencontainers.image.revision": "0000000000000000000000000000000000000001"
+        }
+      },
+      "manifest": {
+        "digest": "sha256:1111111111111111111111111111111111111111111111111111111111111111",
+        "annotations": {
+          "org.opencontainers.image.source": "https://example.invalid/synthetic/widget",
+          "org.opencontainers.image.revision": "0000000000000000000000000000000000000001"
+        }
+      },
+      "config": {
+        "annotations": {
+          "org.opencontainers.image.source": "https://example.invalid/synthetic/widget",
+          "org.opencontainers.image.revision": "0000000000000000000000000000000000000001"
+        }
+      }
+    },
+    {
+      "platform": { "os": "linux", "architecture": "arm64", "variant": "v8" },
+      "descriptor": {
+        "digest": "sha256:2222222222222222222222222222222222222222222222222222222222222222",
+        "annotations": {
+          "org.opencontainers.image.source": "https://example.invalid/synthetic/widget",
+          "org.opencontainers.image.revision": "0000000000000000000000000000000000000001"
+        }
+      },
+      "manifest": {
+        "digest": "sha256:2222222222222222222222222222222222222222222222222222222222222222",
+        "annotations": {
+          "org.opencontainers.image.source": "https://example.invalid/synthetic/widget"
+        }
+      },
+      "config": {
+        "annotations": {
+          "org.opencontainers.image.source": "https://example.invalid/synthetic/widget",
+          "org.opencontainers.image.revision": "0000000000000000000000000000000000000001"
+        }
+      }
+    }
+  ]
+}

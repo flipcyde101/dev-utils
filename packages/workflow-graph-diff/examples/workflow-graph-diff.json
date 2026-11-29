@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "before": {
+    "nodes": [
+      { "id": "n-trigger", "type": "n8n-nodes-base.webhook", "typeVersion": 2, "name": "Incoming", "position": [0, 0] },
+      { "id": "n-check", "type": "n8n-nodes-base.if", "typeVersion": 2.2, "name": "Is valid", "position": [200, 0] },
+      { "id": "n-ok", "type": "n8n-nodes-base.set", "typeVersion": 3.4, "name": "Mark ok", "position": [400, -80] },
+      { "id": "n-reject", "type": "n8n-nodes-base.noOp", "typeVersion": 1, "name": "Reject", "position": [400, 80] },
+      { "id": "n-notify", "type": "n8n-nodes-base.httpRequest", "typeVersion": 4.2, "name": "Notify", "position": [600, -80], "retryOnFail": false }
+    ],
+    "connections": [
+      { "from": "n-trigger", "outputIndex": 0, "to": "n-check", "inputIndex": 0 },
+      { "from": "n-check", "outputIndex": 0, "to": "n-ok", "inputIndex": 0 },
+      { "from": "n-check", "outputIndex": 1, "to": "n-reject", "inputIndex": 0 },
+      { "from": "n-ok", "outputIndex": 0, "to": "n-notify", "inputIndex": 0 },
+      { "from": "n-ok", "outputIndex": 0, "to": "n-reject", "inputIndex": 0 }
+    ]
+  },
+  "after": {
+    "nodes": [
+      { "id": "n-notify", "type": "n8n-nodes-base.httpRequest", "typeVersion": 4.2, "name": "Send notice", "position": [640, -60], "retryOnFail": true, "maxTries": 3 },
+      { "id": "n-reject", "type": "n8n-nodes-base.noOp", "typeVersion": 1, "name": "Reject", "position": [400, 80] },
+      { "id": "n-ok", "type": "n8n-nodes-base.set", "typeVersion": 3.4, "name": "Mark ok", "position": [400, -80] },
+      { "id": "n-check", "type": "n8n-nodes-base.if", "typeVersion": 2.2, "name": "Is the payload valid", "position": [220, 0] },
+      { "id": "n-trigger", "type": "n8n-nodes-base.webhook", "typeVersion": 2, "name": "Incoming", "position": [0, 0] }
+    ],
+    "connections": [
+      { "from": "n-ok", "outputIndex": 0, "to": "n-reject", "inputIndex": 0 },
+      { "from": "n-ok", "outputIndex": 0, "to": "n-notify", "inputIndex": 0 },
+      { "from": "n-check", "outputIndex": 1, "to": "n-reject", "inputIndex": 0 },
+      { "from": "n-check", "outputIndex": 0, "to": "n-ok", "inputIndex": 0 },
+      { "from": "n-trigger", "outputIndex": 0, "to": "n-check", "inputIndex": 0 }
+    ]
+  },
+  "requiredRoutes": [
+    { "from": "n-check", "outputIndex": 0, "to": "n-ok" },
+    { "from": "n-check", "outputIndex": 1, "to": "n-reject", "inputIndex": 0 }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "key": "sku",
+  "beforeCsv": "sku,title,price\nA-100,\"Widget, Basic\",12.00\nA-200,\"Bracket, Heavy\",18.50\nA-300,Washer,0.50\n",
+  "afterCsv": "sku,title,price\nA-100,\"Widget, Basic\",12.00\nA-200,\"Bracket, Heavy\",19.75\nA-400,\"Gasket, Flat\",3.25\n"
+}

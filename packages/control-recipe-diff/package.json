@@ -1,0 +1,14 @@
+{
+  "name": "control-recipe-diff",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Compare two supplied experiment plans against their explicit allowed differences.",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test \"test/control-recipe-diff.test.mjs\""
+  },
+  "license": "MIT"
+}

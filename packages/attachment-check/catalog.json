@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "id": "attachment-check",
+      "name": "Attachment Check",
+      "lane": "G4",
+      "type": "general",
+      "input": "{rules:{count,minCount,maxBytes,extensions,requiredNames},attachments:[{name,size,mediaType}]}",
+      "output": "Compare file metadata with explicit requirements and list actionable counts, names, sizes and extension discrepancies.",
+      "accept": "Oversized file and missing named attachment are separate failures; plausible but unverified MIME evidence is clear."
+    }
+  ]
+}

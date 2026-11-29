@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "id": "command-preview",
+      "name": "Command Preview",
+      "lane": "G2",
+      "type": "general",
+      "input": "{command,shell,cwd,candidatePaths:[string]}",
+      "output": "Analyze a documented safe subset of literal arguments and simple globs with caller-supplied candidates. Report unsupported substitutions, pipes and redirections as unknown and never execute the command.",
+      "accept": "Quoted PowerShell path and literal glob resolve lexically. Shell substitution produces unknown with zero effects."
+    }
+  ]
+}

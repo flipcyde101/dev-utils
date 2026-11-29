@@ -1,0 +1,10 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {spawnSync} from 'node:child_process';
+const run=(...args)=>spawnSync(process.execPath,['bin/replaybound.js',...args],{encoding:'utf8'});
+test('fixture CLI reports disagreement',()=>{const r=run('--input','fixtures/demo.json');assert.equal(r.status,0);assert.equal(JSON.parse(r.stdout).checked,3);assert.equal(JSON.parse(r.stdout).state,'FAIL');assert.equal(r.stderr,'');});
+test('invalid input has static diagnostic without echo',()=>{const r=run('--input','private-missing-value');assert.equal(r.status,2);assert.equal(r.stderr.trim(),'Invalid input');assert.equal(r.stdout,'');});
+test('help and version',()=>{assert.equal(run('--help').status,0);assert.equal(run('--version').stdout.trim(),'0.1.0');});
+import {mkdtempSync,writeFileSync,rmSync} from 'node:fs';
+import {join} from 'node:path';
+test('oversize and malformed JSON rejected',()=>{const dir=mkdtempSync(join(process.cwd(),'test','scratch-'));try{const file=join(dir,'input.json');for(const value of ['{', ' '.repeat(1048577)]){writeFileSync(file,value);const r=run('--input',file);assert.equal(r.status,2);assert.equal(r.stderr.trim(),'Invalid input');}}finally{rmSync(dir,{recursive:true});}});

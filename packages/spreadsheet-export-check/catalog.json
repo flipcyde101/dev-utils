@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "id": "spreadsheet-export-check",
+      "name": "Spreadsheet Export Check",
+      "lane": "G4",
+      "type": "general",
+      "input": "{csv,columns:[{name,kind,width?}],decimalSeparator?}",
+      "output": "Check expected fixed-width IDs, dates, decimal locale, and unexpected formula-looking values without evaluating cells.",
+      "accept": "Lost leading zero and formula-like unexpected text are attributed to the exact row and column."
+    }
+  ]
+}

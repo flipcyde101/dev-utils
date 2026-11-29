@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "widthBefore": 10,
+  "widthAfter": 5,
+  "before": { "text": "\u001b[32mabcdefghij\u001b[0m\r\nxyz\r\n" },
+  "additionalRunnerBytes": { "text": "" },
+  "afterRows": [
+    "abcde",
+    { "text": "fghij", "wrapped": true },
+    "xyz"
+  ]
+}

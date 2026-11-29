@@ -1,0 +1,204 @@
+[
+  {
+    "tool": "argv-roundtrip",
+    "repo": "https://github.com/flipcyde101/argv-roundtrip",
+    "commit": "fd40bb68784cacf81ada93326e636e7eb5ca1d38"
+  },
+  {
+    "tool": "attachment-check",
+    "repo": "https://github.com/flipcyde101/attachment-check",
+    "commit": "aca4cc727b9bf66af687cf304589467d25ae963c"
+  },
+  {
+    "tool": "cfdoctor",
+    "repo": "https://github.com/flipcyde101/cfdoctor",
+    "commit": "cdba7b5d6cc0f835b0e53a026b65f7e53e08d7f8"
+  },
+  {
+    "tool": "checkout-bytes",
+    "repo": "https://github.com/flipcyde101/checkout-bytes",
+    "commit": "33b5a0b3d531e97e5c2e00cde77b310e1469a4bb"
+  },
+  {
+    "tool": "command-preview",
+    "repo": "https://github.com/flipcyde101/command-preview",
+    "commit": "4a082bd00e435530917c32b7d373ce80e144440d"
+  },
+  {
+    "tool": "config-origin",
+    "repo": "https://github.com/flipcyde101/config-origin",
+    "commit": "cd563cfd7b5ee5f83386d04a0004eaaef360140f"
+  },
+  {
+    "tool": "config-output-contract",
+    "repo": "https://github.com/flipcyde101/config-output-contract",
+    "commit": "3e44a42b51aac785daf86766f676758d03cce739"
+  },
+  {
+    "tool": "control-recipe-diff",
+    "repo": "https://github.com/flipcyde101/control-recipe-diff",
+    "commit": "15d09406a098951f1b14ae7feb61fa89dc10df0b"
+  },
+  {
+    "tool": "delivery-manifest",
+    "repo": "https://github.com/flipcyde101/delivery-manifest",
+    "commit": "a638eba163b50f5f03dec913078057fbdd7bd9fe",
+    "factory": {
+      "monorepo": "dev-toolkit-expansion-60",
+      "branch": "work/factory-rehearsal-delivery-proofs-20261128",
+      "commit": "e022125f38d214702ac690da8639407f924a0f18",
+      "note": "local monorepo branch; not on GitHub"
+    }
+  },
+  {
+    "tool": "envroute",
+    "repo": "https://github.com/flipcyde101/envroute",
+    "commit": "70d3dfd8e106573aef5fbe4afce3e9606d44d0e3"
+  },
+  {
+    "tool": "envstash",
+    "repo": "https://github.com/flipcyde101/envstash",
+    "commit": "eb6f7f5c45a1dd080e285633afc9c1b8131429ff"
+  },
+  {
+    "tool": "fixture-shrink",
+    "repo": "https://github.com/flipcyde101/fixture-shrink",
+    "commit": "32e25f38d2ffe049ba0c0ec2dc66215d59b45e6a"
+  },
+  {
+    "tool": "folder-portability-check",
+    "repo": "https://github.com/flipcyde101/folder-portability-check",
+    "commit": "7ce22c183cfe906c9dd6a1a280151228568af0a4"
+  },
+  {
+    "tool": "informer-readiness-check",
+    "repo": "https://github.com/flipcyde101/informer-readiness-check",
+    "commit": "3bc47a636ed3bb3638b22930e046a0dce782bca3"
+  },
+  {
+    "tool": "instrumentor-toggle-check",
+    "repo": "https://github.com/flipcyde101/instrumentor-toggle-check",
+    "commit": "4c5565046644211f2f29bc1f2167abbdc0697bd2"
+  },
+  {
+    "tool": "lock-lane-diff",
+    "repo": "https://github.com/flipcyde101/lock-lane-diff",
+    "commit": "409ce5717e0f9ef238f9c0e954d0fa4fbc54af07"
+  },
+  {
+    "tool": "metric-window-check",
+    "repo": "https://github.com/flipcyde101/metric-window-check",
+    "commit": "505e7ff7dcccf757df6daebde29711bd4d35df22"
+  },
+  {
+    "tool": "oci-annotation-scope",
+    "repo": "https://github.com/flipcyde101/oci-annotation-scope",
+    "commit": "151501d1f45180f8796138df140531c369170c3e"
+  },
+  {
+    "tool": "oci-platform-proof",
+    "repo": "https://github.com/flipcyde101/oci-platform-proof",
+    "commit": "6990bfc644b1976d9d283980da5aa9f695917fb0"
+  },
+  {
+    "tool": "paste-preview",
+    "repo": "https://github.com/flipcyde101/paste-preview",
+    "commit": "0253265a5daef1d954ee3574f55172ebc0400fa1"
+  },
+  {
+    "tool": "planflare",
+    "repo": "https://github.com/flipcyde101/planflare",
+    "commit": "b7a0114e7b62c4b54caeb871281584455f68138c"
+  },
+  {
+    "tool": "portmap",
+    "repo": "https://github.com/flipcyde101/portmap",
+    "commit": "1a3da129e899cea31cdf9f2a18151101dc6a0643"
+  },
+  {
+    "tool": "pty-reflow-check",
+    "repo": "https://github.com/flipcyde101/pty-reflow-check",
+    "commit": "71122eb3189bdd841e451431f4afa6009574adee"
+  },
+  {
+    "tool": "q9s",
+    "repo": "https://github.com/flipcyde101/q9s",
+    "commit": "3ad4c152e14e8bf8ae7ccfb7088983b8d75d1d8c"
+  },
+  {
+    "tool": "replaybound",
+    "repo": "https://github.com/flipcyde101/replaybound",
+    "commit": "3fe00a9726099c1329253337f5b5b9e66c04ca82"
+  },
+  {
+    "tool": "repodoctor",
+    "repo": "https://github.com/flipcyde101/repodoctor",
+    "commit": "ebfb444199263eee890db4c7a36dc27a6454ac18"
+  },
+  {
+    "tool": "restore-sample",
+    "repo": "https://github.com/flipcyde101/restore-sample",
+    "commit": "1589f182c14af68b68acc8f57026f56d1d6ef8f6"
+  },
+  {
+    "tool": "safe-sample",
+    "repo": "https://github.com/flipcyde101/safe-sample",
+    "commit": "cd9b21b16635fde50771902c3356fcc164934e78"
+  },
+  {
+    "tool": "semconv-mapping-check",
+    "repo": "https://github.com/flipcyde101/semconv-mapping-check",
+    "commit": "fe842e4a60fe90a08a2d2ce717efdf76d567af38"
+  },
+  {
+    "tool": "spreadsheet-export-check",
+    "repo": "https://github.com/flipcyde101/spreadsheet-export-check",
+    "commit": "46ce80cb0fa758e6f232a91c14074373ef964afe"
+  },
+  {
+    "tool": "sqlpeek",
+    "repo": "https://github.com/flipcyde101/sqlpeek",
+    "commit": "4902dcc51525d4ad73c9c59bfd39d1d8d31c0cfa"
+  },
+  {
+    "tool": "submit-envelope-check",
+    "repo": "https://github.com/flipcyde101/submit-envelope-check",
+    "commit": "7dd54707619dd27e05f54cea34ac5a5c951c0cdb",
+    "factory": {
+      "monorepo": "github-work-toolkit-20",
+      "branch": "work/factory-rendered-proof-20261128",
+      "commit": "a821c266e99ac8d4b8a177fc03a5e42cdbe71c20",
+      "note": "local monorepo branch; not on GitHub"
+    }
+  },
+  {
+    "tool": "table-change-card",
+    "repo": "https://github.com/flipcyde101/table-change-card",
+    "commit": "d13a5493349a90fa19e7f9bf51a008885329fcf1"
+  },
+  {
+    "tool": "timeline-align",
+    "repo": "https://github.com/flipcyde101/timeline-align",
+    "commit": "61d8f1cfcf0de268baaf3605d9f9b377d8367624"
+  },
+  {
+    "tool": "treesweep",
+    "repo": "https://github.com/flipcyde101/treesweep",
+    "commit": "fe7535f17ab54820e0a4829c72845ab849dd84d3"
+  },
+  {
+    "tool": "workflow-claim-oracle",
+    "repo": "https://github.com/flipcyde101/workflow-claim-oracle",
+    "commit": "cea71cb8af8f34c427e4cace92491f39cf0a0386"
+  },
+  {
+    "tool": "workflow-graph-diff",
+    "repo": "https://github.com/flipcyde101/workflow-graph-diff",
+    "commit": "ebb75910c293b1eb0e129b2b4c672702dc232c13"
+  },
+  {
+    "tool": "workflow-stub-fixtures",
+    "repo": "https://github.com/flipcyde101/workflow-stub-fixtures",
+    "commit": "5639a09c639454fd68f8c561d632e5192bb81ffc"
+  }
+]

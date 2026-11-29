@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "metricName": "http.server.request.duration",
+  "outerWindow": {
+    "start": {
+      "value": 0.1,
+      "unit": "s"
+    },
+    "end": {
+      "value": 1.95,
+      "unit": "s"
+    }
+  },
+  "instrumentedWindow": {
+    "start": {
+      "value": 1820,
+      "unit": "ms"
+    },
+    "end": {
+      "value": 1868,
+      "unit": "ms"
+    }
+  },
+  "reportedDuration": {
+    "value": 0.049,
+    "unit": "s"
+  },
+  "tolerance": {
+    "value": 3,
+    "unit": "ms"
+  }
+}

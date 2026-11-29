@@ -1,0 +1,22 @@
+{
+  "name": "dev-utils",
+  "version": "0.1.0",
+  "private": true,
+  "description": "General local developer utilities: repo health, ports, environment routing, SQLite peeks, queues, config origins, fixtures and workflow checks.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "dev-utils": "./bin/dev-utils.mjs"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build -w packages/planflare && npm run build -w packages/q9s",
+    "test": "npm test --workspaces --if-present",
+    "list": "node bin/dev-utils.mjs --list"
+  }
+}

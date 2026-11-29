@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "id": "folder-portability-check",
+      "name": "Folder Portability Check",
+      "lane": "G2",
+      "type": "general",
+      "input": "{paths:[string]}",
+      "output": "Flag case-insensitive, Unicode normalization, Windows reserved names and trailing-dot collisions without changing files.",
+      "accept": "AUX.txt, a case pair and an NFC/NFD pair are flagged. Distinct nested names remain separate."
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+[
+  {
+    "id": "argv-roundtrip",
+    "rank": 19,
+    "bottleneck": "Compare expected and captured argument arrays across stages and locate the first change.",
+    "overlap": "Standalone local evidence checker.",
+    "contract": "Compare expected and captured argument arrays across stages and locate the first change."
+  }
+]

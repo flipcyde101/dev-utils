@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "id": "safe-sample",
+      "name": "Safe Sample",
+      "lane": "G1",
+      "type": "general",
+      "input": "{tables:[{name,rows,primaryKey,foreignKeys,replaceColumns}],limit?}",
+      "output": "Produce a small deterministic JSON sample with synthetic values for marked fields and preserve declared foreign key relationships.",
+      "accept": "Sensitive values are absent, retained children point to retained synthetic parents, and nullable fields remain null."
+    }
+  ]
+}

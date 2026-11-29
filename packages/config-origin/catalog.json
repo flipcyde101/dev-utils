@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "id": "config-origin",
+      "name": "Config Origin",
+      "lane": "G2",
+      "type": "general",
+      "input": "{key,layers:[{name,values}],sensitiveKeys?:[string]}",
+      "output": "Walk explicitly ordered configuration layers and report winning value and source only for the requested key; mask sensitive values.",
+      "accept": "An empty string overrides a default. A marked secret value never appears in the result."
+    }
+  ]
+}

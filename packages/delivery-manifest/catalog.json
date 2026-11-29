@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "id": "delivery-manifest",
+      "name": "Delivery Manifest",
+      "lane": "G2",
+      "type": "general",
+      "input": "{expected:[{path,sha256}],received:[{path,sha256}]}",
+      "output": "Compare deterministic relative-path digest catalogs and report changed, missing and extra files.",
+      "accept": "One renamed, one changed and one unchanged artifact are distinguished; paths outside the declared root are rejected."
+    }
+  ]
+}
