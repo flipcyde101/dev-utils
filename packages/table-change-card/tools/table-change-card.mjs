@@ -111,10 +111,8 @@ function parseCsv(csvText, sideLabel) {
     if (entry.cells.length !== headers.length) {
       throw new InputError(`${sideLabel} row at line ${entry.line} has ${entry.cells.length} cell(s), expected ${headers.length}.`);
     }
-    const values = {};
-    for (let c = 0; c < headers.length; c += 1) {
-      values[headers[c]] = entry.cells[c];
-    }
+    // Define own data properties even for a valid header such as __proto__.
+    const values = Object.fromEntries(headers.map((header, c) => [header, entry.cells[c]]));
     records.push({ rowNumber: r, line: entry.line, values });
   }
 

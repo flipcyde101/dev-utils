@@ -66,3 +66,49 @@ test('malformed CSV or missing key column throws InputError', () => {
   assert.throws(() => analyze({ beforeCsv: 'id,a\n1,x,extra', afterCsv: 'id,a\n1,x', key: 'id' }), InputError);
   assert.throws(() => analyze({ beforeCsv: 'id,a\n1,x', afterCsv: 'id,a\n1,x', key: 'missing' }), InputError);
 });
+
+test('__proto__ key values stay distinct and changes remain attributed', () => {
+  const result = analyze({
+    key: '__proto__',
+    beforeCsv: '__proto__,amount\nA,1\nB,2',
+    afterCsv: '__proto__,amount\nA,1\nB,3',
+  });
+  assert.equal(result.status, 'ok');
+  assert.equal(result.counts.duplicates, 0);
+  assert.deepEqual(result.unchangedKeys, ['A']);
+  assert.equal(result.changed.length, 1);
+  assert.equal(result.changed[0].key, 'B');
+  assert.deepEqual(result.changed[0].changes, [
+    { column: 'amount', before: '2', after: '3', presentBefore: true, presentAfter: true },
+  ]);
+});
+
+test('__proto__ cells are ordinary own data in added, removed and changed rows', () => {
+  const result = analyze({
+    key: 'id',
+    beforeCsv: 'id,__proto__\nkept,old\nremoved,red',
+    afterCsv: 'id,__proto__\nkept,new\nadded,blue',
+  });
+  assert.equal(result.changed.length, 1);
+  assert.deepEqual(result.changed[0].changes, [
+    { column: '__proto__', before: 'old', after: 'new', presentBefore: true, presentAfter: true },
+  ]);
+  for (const [row, expected] of [[result.added[0], 'blue'], [result.removed[0], 'red']]) {
+    assert.equal(Object.hasOwn(row.values, '__proto__'), true);
+    assert.equal(row.values.__proto__, expected);
+    assert.equal(Object.getPrototypeOf(row.values), Object.prototype);
+    assert.equal(JSON.parse(JSON.stringify(row)).values.__proto__, expected);
+  }
+});
+
+test('prototype-shaped column names and exact duplicate values follow the normal contract', () => {
+  for (const key of ['__proto__', 'constructor', 'toString', 'hasOwnProperty']) {
+    const csv = `${key},amount\nA,1\nA,2\nB,3`;
+    const result = analyze({ key, beforeCsv: csv, afterCsv: csv });
+    assert.equal(result.status, 'duplicates-detected');
+    assert.deepEqual(result.unchangedKeys, ['B']);
+    assert.deepEqual(result.duplicates, [{
+      key: 'A', beforeRows: [1, 2], beforeLines: [2, 3], afterRows: [1, 2], afterLines: [2, 3],
+    }]);
+  }
+});
